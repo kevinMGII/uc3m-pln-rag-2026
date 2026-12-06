@@ -43,6 +43,8 @@ Los cuatro integrantes revisaron las **100 consultas**, 25 por persona, con una 
 
 Se reconstruyeron **TF-IDF + coseno** (Gensim) y **BM25 Lucene** (`bm25s`, `k1=1,5`, `b=0,75`) sobre los 10.261 fragmentos y se evaluó el **documento** de referencia, agrupando fragmentos por mejor puntuación y eliminando duplicados antes del top 5/10. Las consultas reciben idéntico preprocesado. Se documentan métricas, fallos comunes, McNemar exacto, evaluación secundaria del fragmento de origen, solape léxico y efecto de los n-gramas.
 
+**Exportación de rankings para el Hito 2.** Se añadió una celda que guarda los 100 primeros documentos recuperados por TF-IDF y BM25 para cada consulta en `cache/baseline_rankings.json`. Este archivo permite reutilizar los rankings en el Hito 2 para analizar aciertos y fallos y realizar la búsqueda híbrida, sin reconstruir los índices dispersos. Se comprobó que los 10 primeros documentos coinciden con los rankings originales, por lo que las métricas del Hito 1 no se modifican.
+
 | Versión y método | Recall@5 | Recall@10 | MRR@10 |
 |---|---:|---:|---:|
 | Original — TF-IDF (82 consultas) | 0,7927 | 0,8780 | 0,6759 |

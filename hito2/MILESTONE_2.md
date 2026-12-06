@@ -9,6 +9,8 @@
 
 **Colección y evaluación.** Se mantienen los **3.157 artículos de Wikipedia**, sus **10.261 fragmentos** (documentos de hasta 400 palabras completos; los demás, 200–300 palabras y 45 de solapamiento) y las **43 consultas** del `queries.jsonl` del Hito 1 corregido. Se recuperan fragmentos, se puntúa cada documento por su mejor fragmento, se eliminan duplicados y se calculan Recall@5, Recall@10 y MRR@10 **a nivel de documento**. Los baselines se recalcularon tras las correcciones.
 
+**Reutilización de los baselines.** Los rankings de TF-IDF y BM25 del Hito 1 corregido se exportaron a `cache/baseline_rankings.json`, con los 100 primeros documentos por consulta. Los utilizaremos para comparar los aciertos y fallos de los métodos y, posteriormente, implementar la búsqueda híbrida RRF. Se verificó que el top 10 es idéntico al evaluado originalmente en el Hito 1.
+
 **Embeddings:** `[MODELO MULTILINGÜE]`, `model.max_seq_length = [N]` tokens, `[D]` dimensiones; **[X] %** de fragmentos truncados (medidos con el tokenizador del modelo elegido). `[PREFIJOS DE CONSULTA/DOCUMENTO, SI PROCEDEN]` (por ejemplo, E5 usa `query: ` / `passage: `). El experimento previo con `BAAI/bge-small-en-v1.5` (solo inglés: 512 tokens, 384 dimensiones, **4,1 %** truncado) es **provisional**: las nuevas instrucciones requieren elegir y evaluar un modelo **multilingüe** y reconstruir sus embeddings.
 
 **Base vectorial y recuperación:** **Chroma**, persistente, **distancia coseno**, con vector, texto, `chunk_id`, `doc_id`, título y URL de cada fragmento. Ya se comprobó la integridad del índice exploratorio (10.261 entradas). Con el modelo definitivo: `[N FRAGMENTOS CANDIDATOS]`; agrupar por documento antes del top K. **Opcional:** `[RRF / RERANKER / NO IMPLEMENTADO]`.
