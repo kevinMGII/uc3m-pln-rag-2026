@@ -38,6 +38,8 @@
 | Idioma | `[N]` preguntas en español e inglés; % respondidas en el idioma de la pregunta | `[A/N; %]` |
 | Tiempo de respuesta | Mediana de latencia por consulta para el RAG completo | `[X s]` |
 
+**Revisión manual del LLM juez.** Se contrastarán manualmente sus valoraciones en una muestra de 10 respuestas. Como orientación, podrán consultarse las respuestas preliminares (`answer`) y los fragmentos de origen (`source_chunk`) del Hito 1. Estas respuestas no fueron validadas, por lo que la revisión se basará en comprobar directamente la información de los documentos y los fragmentos proporcionados al chatbot.
+
 **Ejemplos y errores:** `[1 ACIERTO: consulta, evidencia, respuesta y citas]`; `[1 FALLO DE RECUPERACIÓN: el documento necesario no estaba entre los recuperados]`; `[1 FALLO DE GENERACIÓN: había evidencia, pero la respuesta/cita fue incorrecta]`. **Limitaciones:** `[ALUCINACIONES, CONSULTAS POCO ESPECÍFICAS, PARÁFRASIS, TIEMPO DE RESPUESTA Y DEMÁS ERRORES OBSERVADOS]`.
 
 ## Correcciones del Hito 1 y decisiones pendientes
