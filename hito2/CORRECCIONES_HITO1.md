@@ -56,4 +56,5 @@ Se reconstruyeron **TF-IDF + coseno** (Gensim) y **BM25 Lucene** (`bm25s`, `k1=1
 
 ## 3. Transparencia y límites
 
-La corrección se diseñó para reducir consultas inválidas y reforzar la evaluación, **no para elevar artificialmente los resultados del baseline**. Las 43 consultas siguen teniendo distintos niveles de especificidad y el análisis de errores forma parte del resultado. La revisión manual reduce errores conocidos, pero no garantiza que todas las preguntas sean inequívocas. El segundo LLM no sustituyó la revisión humana. Las respuestas preliminares requieren verificación en el Hito 2.
+La corrección se diseñó para reducir consultas inválidas y reforzar la evaluación, **no para elevar artificialmente los resultados del baseline**. Las 43 consultas siguen teniendo distintos niveles de especificidad y el análisis de errores forma parte del resultado. La revisión manual reduce errores conocidos, pero no garantiza que todas las preguntas sean inequívocas. El segundo LLM no sustituyó la revisión humana. Las respuestas preliminares del Hito 1 no se consideran referencias validadas. Se conservarán como orientación para las 10 revisiones manuales del LLM juez previstas en el Hito 2, contrastándolas siempre con la información de los documentos originales.
+
