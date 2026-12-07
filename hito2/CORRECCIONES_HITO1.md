@@ -1,6 +1,6 @@
 # Correcciones del Hito 1 respecto a la entrega original
 
-**Proyecto:** chatbot RAG sobre misiones espaciales (PLN, UC3M, 2026/27). Este documento complementa `hito1.ipynb` corregido y `MILESTONE_2.md`, sin sustituir sus resultados ni sus instrucciones de reproducción. La comparación se ha hecho entre el notebook original adjuntado (`hito1/hito1.ipynb`, 29 celdas) y el revisado (`hito2/hito1.ipynb`, 37 celdas).
+**Proyecto:** chatbot RAG sobre misiones espaciales (PLN, UC3M, 2026/27). Este documento complementa `hito1.ipynb` corregido y `MILESTONE_2.md`, sin sustituir sus resultados ni sus instrucciones de reproducción. La comparación se ha hecho entre el notebook original adjuntado (`hito1/hito1.ipynb`, 29 celdas) y el revisado (`hito2/hito1.ipynb`, 39 celdas).
 
 ## 1. Resumen cuantitativo
 
@@ -25,7 +25,7 @@
 
 ### Colección y fragmentación
 
-Se excluyeron los **157 PDF** procedentes de NTRS, JPL y los *press kits* del Apolo. Representaban aproximadamente el **5 % de los documentos**, pero generaban **9.359 de 19.620 fragmentos (casi el 48 %)**; un PDF tenía 1.244 fragmentos. Esto hacía muy heterogéneo el índice y podía favorecer a documentos largos al conservar la puntuación del mejor fragmento. Se mantienen los identificadores, la longitud objetivo (300 palabras), los documentos cortos completos (hasta 400 palabras) y los 45 términos de solapamiento; ahora hay 10.261 fragmentos. El Hito 2 **debe usar estos mismos fragmentos**.
+Se excluyeron los **157 PDF** procedentes de NTRS, JPL y los *press kits* del Apolo. Representaban aproximadamente el **5 % de los documentos**, pero generaban **9.359 de 19.620 fragmentos (casi el 48 %)**; un PDF tenía 1.244 fragmentos. Esto hacía muy heterogéneo el índice y podía favorecer a documentos largos al conservar la puntuación del mejor fragmento. Se mantienen los identificadores, la longitud objetivo (300 palabras), los documentos cortos completos (hasta 400 palabras) y el solapamiento de 45 palabras; ahora hay 10.261 fragmentos. El Hito 2 **debe usar estos mismos fragmentos**.
 
 ### Preprocesado y n-gramas
 
@@ -38,6 +38,10 @@ En lugar de utilizar el conjunto original de `llama3.1:8b`, se generaron **100 n
 ### Revisión manual completa
 
 Los cuatro integrantes revisaron las **100 consultas**, 25 por persona, con una segunda pasada más rápida sobre las conservadas. Se evalúa **la calidad de la pregunta**, no la validez de la respuesta generada como referencia definitiva del Hito 2. Para decidir un descarte se comprueba el fragmento, el artículo completo y, cuando es necesario, otros documentos relacionados. Cada descarte tiene **un motivo principal**: ambigua, dato erróneo, trivial o copia literal (≥ 5 palabras consecutivas reformulables; con excepciones justificadas). En lugar de ampliar `relevant_ids` ante una pregunta ambigua, se descarta para evitar etiquetar como fallo la recuperación de otro documento igualmente válido. Se conservan 43 preguntas, incluidas 21 con avisos que no justificaron descartarlas.
+
+### Longitud de los fragmentos y modelo de embeddings
+
+La corrección advertía de que un fragmento de 300 palabras tiene unos 400 tokens, más de los 256 que admite `all-MiniLM-L6-v2`. Se resuelve en el Hito 2: se usa `BAAI/bge-m3`, con un máximo de 8.192 tokens, y ningún fragmento se trunca (mediana de 437 tokens, medida con su tokenizador).
 
 ### Nuevos baselines y evaluación
 
@@ -56,5 +60,5 @@ Se reconstruyeron **TF-IDF + coseno** (Gensim) y **BM25 Lucene** (`bm25s`, `k1=1
 
 ## 3. Transparencia y límites
 
-La corrección se diseñó para reducir consultas inválidas y reforzar la evaluación, **no para elevar artificialmente los resultados del baseline**. Las 43 consultas siguen teniendo distintos niveles de especificidad y el análisis de errores forma parte del resultado. La revisión manual reduce errores conocidos, pero no garantiza que todas las preguntas sean inequívocas. El segundo LLM no sustituyó la revisión humana. Las respuestas preliminares del Hito 1 no se consideran referencias validadas. Se conservarán como orientación para las 10 revisiones manuales del LLM juez previstas en el Hito 2, contrastándolas siempre con la información de los documentos originales.
+La corrección se diseñó para reducir consultas inválidas y reforzar la evaluación, **no para elevar artificialmente los resultados del baseline**. Las 43 consultas siguen teniendo distintos niveles de especificidad y el análisis de errores forma parte del resultado. La revisión manual reduce errores conocidos, pero no garantiza que todas las preguntas sean inequívocas. El segundo LLM no sustituyó la revisión humana. Las respuestas preliminares del Hito 1 no se consideran referencias validadas. En el Hito 2 se han usado solo como orientación en la revisión manual de 10 respuestas del LLM juez, contrastándolas siempre con los fragmentos que recibió el chatbot.
 
