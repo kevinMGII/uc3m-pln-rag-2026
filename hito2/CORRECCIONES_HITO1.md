@@ -19,13 +19,15 @@
 | Consultas conservadas en `queries.jsonl` | 82 | **43** |
 | Descartes | 18 (16 dato erróneo, 1 trivial, 1 ambigua) | **57 (37 ambiguas, 10 erróneas, 8 triviales, 2 copia literal)** |
 
-**Atención:** las 100 preguntas de la versión corregida se generaron de nuevo a partir del corpus modificado; no debe interpretarse la diferencia «82 → 43» como si fueran exactamente las mismas 100 consultas.
+**Atención:** las 100 preguntas de la versión corregida se generaron de nuevo a partir del corpus modificado; no debe interpretarse la diferencia "82 a 43" como si fueran exactamente las mismas 100 consultas.
 
 ## 2. Motivos de las correcciones
 
 ### Colección y fragmentación
 
 Se excluyeron los **157 PDF** procedentes de NTRS, JPL y los *press kits* del Apolo. Representaban aproximadamente el **5 % de los documentos**, pero generaban **9.359 de 19.620 fragmentos (casi el 48 %)**; un PDF tenía 1.244 fragmentos. Esto hacía muy heterogéneo el índice y podía favorecer a documentos largos al conservar la puntuación del mejor fragmento. Se mantienen los identificadores, la longitud objetivo (300 palabras), los documentos cortos completos (hasta 400 palabras) y el solapamiento de 45 palabras; ahora hay 10.261 fragmentos. El Hito 2 **debe usar estos mismos fragmentos**.
+
+Tras excluir los PDF, el máximo de fragmentos por documento se reduce de 1.244 a 78, con una mediana de 2. Además, se incorpora una evaluación secundaria a nivel del fragmento de origen y se analiza la longitud de los documentos recuperados incorrectamente frente a la de los relevantes. Se observa una posible tendencia de TF-IDF a favorecer documentos largos, pero no se confirma un sesgo sistemático.
 
 ### Preprocesado y n-gramas
 
@@ -37,7 +39,13 @@ En lugar de utilizar el conjunto original de `llama3.1:8b`, se generaron **100 n
 
 ### Revisión manual completa
 
-Los cuatro integrantes revisaron las **100 consultas**, 25 por persona, con una segunda pasada más rápida sobre las conservadas. Se evalúa **la calidad de la pregunta**, no la validez de la respuesta generada como referencia definitiva del Hito 2. Para decidir un descarte se comprueba el fragmento, el artículo completo y, cuando es necesario, otros documentos relacionados. Cada descarte tiene **un motivo principal**: ambigua, dato erróneo, trivial o copia literal (≥ 5 palabras consecutivas reformulables; con excepciones justificadas). En lugar de ampliar `relevant_ids` ante una pregunta ambigua, se descarta para evitar etiquetar como fallo la recuperación de otro documento igualmente válido. Se conservan 43 preguntas, incluidas 21 con avisos que no justificaron descartarlas.
+Los cuatro integrantes revisaron las **100 consultas**, 25 por persona, con una segunda pasada más rápida sobre las conservadas. Se evalúa **la calidad de la pregunta**, no la validez de la respuesta generada como referencia definitiva del Hito 2. Para decidir un descarte se comprueba el fragmento, el artículo completo y, cuando es necesario, otros documentos relacionados. Cada descarte tiene **un motivo principal**: ambigua, dato erróneo, trivial o copia literal (5 o más palabras consecutivas reformulables; con excepciones justificadas). En lugar de ampliar `relevant_ids` ante una pregunta ambigua, se descarta para evitar etiquetar como fallo la recuperación de otro documento igualmente válido. Se conservan 43 preguntas, incluidas 21 con avisos que no justificaron descartarlas.
+
+### Solape léxico
+
+Se modificó el prompt para evitar fechas concretas, favorecer las paráfrasis y reducir la copia literal del fragmento. Mientras que en el conjunto original 72 de 82 consultas incluían un año y 13 copiaban cinco o más palabras consecutivas, en el nuevo conjunto ninguna de las 43 consultas incluye un año y solo 3 presentan dichas coincidencias consecutivas, consideradas aceptables durante la revisión manual.
+
+El solape medio de lemas sigue siendo elevado (81 % frente al 83 % original). Se almacena el solape de cada consulta y se evalúa la recuperación en tres tramos: bajo (1 consulta), medio (16) y alto (26). Esto permite analizar su influencia y comparar posteriormente los métodos dispersos con la recuperación densa del Hito 2, aunque la escasez de consultas con solape bajo limita las conclusiones.
 
 ### Longitud de los fragmentos y modelo de embeddings
 
@@ -51,14 +59,14 @@ Se reconstruyeron **TF-IDF + coseno** (Gensim) y **BM25 Lucene** (`bm25s`, `k1=1
 
 | Versión y método | Recall@5 | Recall@10 | MRR@10 |
 |---|---:|---:|---:|
-| Original — TF-IDF (82 consultas) | 0,7927 | 0,8780 | 0,6759 |
-| Original — BM25 (82 consultas) | 0,9146 | 0,9634 | 0,8813 |
-| **Corregido — TF-IDF (43 consultas)** | **0,6047** | **0,6977** | **0,4812** |
-| **Corregido — BM25 (43 consultas)** | **0,7674** | **0,8605** | **0,7150** |
+| Original: TF-IDF (82 consultas) | 0,7927 | 0,8780 | 0,6759 |
+| Original: BM25 (82 consultas) | 0,9146 | 0,9634 | 0,8813 |
+| **Corregido: TF-IDF (43 consultas)** | **0,6047** | **0,6977** | **0,4812** |
+| **Corregido: BM25 (43 consultas)** | **0,7674** | **0,8605** | **0,7150** |
 
 **No es una comparación experimental del antes/después**: cambiaron corpus, preprocesado y conjunto de consultas. En la versión corregida BM25 supera a TF-IDF (McNemar exacto: p = 0,0156 con K=5 y p = 0,0391 con K=10). El análisis examina 10 fallos comunes en top 5, de los que 5 siguen fuera del top 10, y las dificultades asociadas a descripciones poco específicas, documentos de la misma familia y paráfrasis. El elevado solape medio de lemas (81 %) se declara como limitación posible de un conjunto generado a partir de fragmentos.
 
 ## 3. Transparencia y límites
 
-La corrección se diseñó para reducir consultas inválidas y reforzar la evaluación, **no para elevar artificialmente los resultados del baseline**. Las 43 consultas siguen teniendo distintos niveles de especificidad y el análisis de errores forma parte del resultado. La revisión manual reduce errores conocidos, pero no garantiza que todas las preguntas sean inequívocas. El segundo LLM no sustituyó la revisión humana. Las respuestas preliminares del Hito 1 no se consideran referencias validadas. En el Hito 2 se han usado solo como orientación en la revisión manual de 10 respuestas del LLM juez, contrastándolas siempre con los fragmentos que recibió el chatbot.
+La corrección se diseñó para reducir consultas inválidas y reforzar la evaluación, **no para elevar artificialmente los resultados del baseline**. Las 43 consultas siguen teniendo distintos niveles de especificidad y el análisis de errores forma parte del resultado. La revisión manual reduce errores conocidos, pero no garantiza que todas las preguntas sean inequívocas. El segundo LLM no sustituyó la revisión humana. Las respuestas preliminares del Hito 1 no se consideran referencias validadas. En el Hito 2 se han usado solo como orientación en la revisión manual de 10 respuestas del chatbot evaluadas por el LLM juez, contrastándolas siempre con los fragmentos que recibió el chatbot.
 
