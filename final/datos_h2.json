@@ -1,0 +1,1256 @@
+{
+  "top10": {
+    "TF-IDF": {
+      "q01": [
+        "doc_0499",
+        "doc_0745",
+        "doc_2926",
+        "doc_1055",
+        "doc_3125",
+        "doc_3027",
+        "doc_2684",
+        "doc_0125",
+        "doc_2720",
+        "doc_1303"
+      ],
+      "q02": [
+        "doc_1392",
+        "doc_2099",
+        "doc_1785",
+        "doc_2359",
+        "doc_0134",
+        "doc_2436",
+        "doc_2551",
+        "doc_2394",
+        "doc_1491",
+        "doc_1889"
+      ],
+      "q03": [
+        "doc_2699",
+        "doc_0574",
+        "doc_2369",
+        "doc_2817",
+        "doc_2672",
+        "doc_2901",
+        "doc_2897",
+        "doc_2899",
+        "doc_0140",
+        "doc_3076"
+      ],
+      "q04": [
+        "doc_2392",
+        "doc_2055",
+        "doc_2490",
+        "doc_2414",
+        "doc_2413",
+        "doc_2394",
+        "doc_2393",
+        "doc_2508",
+        "doc_2280",
+        "doc_2315"
+      ],
+      "q05": [
+        "doc_2012",
+        "doc_1668",
+        "doc_1736",
+        "doc_1785",
+        "doc_1666",
+        "doc_0729",
+        "doc_1638",
+        "doc_2411",
+        "doc_1744",
+        "doc_1703"
+      ],
+      "q06": [
+        "doc_2707",
+        "doc_2711",
+        "doc_2754",
+        "doc_2713",
+        "doc_2709",
+        "doc_2568",
+        "doc_2563",
+        "doc_2600",
+        "doc_2706",
+        "doc_2376"
+      ],
+      "q07": [
+        "doc_3053",
+        "doc_3014",
+        "doc_0236",
+        "doc_3149",
+        "doc_0050",
+        "doc_0195",
+        "doc_0106",
+        "doc_0193",
+        "doc_0233",
+        "doc_0192"
+      ],
+      "q08": [
+        "doc_1835",
+        "doc_2881",
+        "doc_2254",
+        "doc_2712",
+        "doc_2678",
+        "doc_2004",
+        "doc_2089",
+        "doc_1962",
+        "doc_1351",
+        "doc_1668"
+      ],
+      "q09": [
+        "doc_1595",
+        "doc_2253",
+        "doc_0187",
+        "doc_1650",
+        "doc_0340",
+        "doc_0879",
+        "doc_1651",
+        "doc_2559",
+        "doc_0812",
+        "doc_0549"
+      ],
+      "q10": [
+        "doc_0672",
+        "doc_0500",
+        "doc_0662",
+        "doc_1607",
+        "doc_2877",
+        "doc_0582",
+        "doc_0542",
+        "doc_1047",
+        "doc_0750",
+        "doc_0628"
+      ],
+      "q11": [
+        "doc_1282",
+        "doc_1498",
+        "doc_1569",
+        "doc_0843",
+        "doc_0917",
+        "doc_1543",
+        "doc_0768",
+        "doc_2392",
+        "doc_1165",
+        "doc_1595"
+      ],
+      "q12": [
+        "doc_1626",
+        "doc_2202",
+        "doc_1579",
+        "doc_0812",
+        "doc_1480",
+        "doc_0771",
+        "doc_0549",
+        "doc_1351",
+        "doc_0899",
+        "doc_2257"
+      ],
+      "q13": [
+        "doc_3113",
+        "doc_1204",
+        "doc_2859",
+        "doc_0494",
+        "doc_0480",
+        "doc_3101",
+        "doc_1178",
+        "doc_0785",
+        "doc_1401",
+        "doc_0179"
+      ],
+      "q14": [
+        "doc_2443",
+        "doc_0140",
+        "doc_1391",
+        "doc_2261",
+        "doc_2434",
+        "doc_1584",
+        "doc_0833",
+        "doc_1707",
+        "doc_1044",
+        "doc_1782"
+      ],
+      "q15": [
+        "doc_0319",
+        "doc_3064",
+        "doc_0393",
+        "doc_2776",
+        "doc_1742",
+        "doc_0580",
+        "doc_1150",
+        "doc_0650",
+        "doc_2628",
+        "doc_0387"
+      ],
+      "q16": [
+        "doc_3016",
+        "doc_0703",
+        "doc_2680",
+        "doc_2717",
+        "doc_1560",
+        "doc_2193",
+        "doc_1351",
+        "doc_2716",
+        "doc_3011",
+        "doc_0544"
+      ],
+      "q17": [
+        "doc_1431",
+        "doc_0694",
+        "doc_0225",
+        "doc_2939",
+        "doc_1282",
+        "doc_1410",
+        "doc_1502",
+        "doc_1434",
+        "doc_0687",
+        "doc_3050"
+      ],
+      "q18": [
+        "doc_2245",
+        "doc_2249",
+        "doc_2092",
+        "doc_2183",
+        "doc_2243",
+        "doc_2967",
+        "doc_2094",
+        "doc_2244",
+        "doc_2182",
+        "doc_1663"
+      ],
+      "q19": [
+        "doc_0324",
+        "doc_1209",
+        "doc_1006",
+        "doc_1269",
+        "doc_1752",
+        "doc_2013",
+        "doc_0336",
+        "doc_1237",
+        "doc_0372",
+        "doc_0091"
+      ],
+      "q20": [
+        "doc_1805",
+        "doc_1975",
+        "doc_1912",
+        "doc_2164",
+        "doc_2176",
+        "doc_1796",
+        "doc_2174",
+        "doc_1721",
+        "doc_1852",
+        "doc_2080"
+      ],
+      "q21": [
+        "doc_3006",
+        "doc_2938",
+        "doc_2363",
+        "doc_1351",
+        "doc_2495",
+        "doc_0355",
+        "doc_2980",
+        "doc_3008",
+        "doc_1441",
+        "doc_2759"
+      ],
+      "q22": [
+        "doc_1234",
+        "doc_2566",
+        "doc_3018",
+        "doc_0566",
+        "doc_2793",
+        "doc_2565",
+        "doc_0283",
+        "doc_0571",
+        "doc_3059",
+        "doc_0548"
+      ],
+      "q23": [
+        "doc_0351",
+        "doc_1116",
+        "doc_1047",
+        "doc_0271",
+        "doc_1052",
+        "doc_0158",
+        "doc_1015",
+        "doc_0058",
+        "doc_0891",
+        "doc_0412"
+      ],
+      "q24": [
+        "doc_2966",
+        "doc_2991",
+        "doc_1034",
+        "doc_1118",
+        "doc_0820",
+        "doc_0737",
+        "doc_3138",
+        "doc_1744",
+        "doc_2259",
+        "doc_1951"
+      ],
+      "q25": [
+        "doc_2611",
+        "doc_2673",
+        "doc_3013",
+        "doc_1007",
+        "doc_1832",
+        "doc_1750",
+        "doc_1191",
+        "doc_1835",
+        "doc_1713",
+        "doc_2884"
+      ],
+      "q26": [
+        "doc_2416",
+        "doc_2055",
+        "doc_1281",
+        "doc_2413",
+        "doc_2267",
+        "doc_2314",
+        "doc_2096",
+        "doc_2051",
+        "doc_2414",
+        "doc_1927"
+      ],
+      "q27": [
+        "doc_0379",
+        "doc_1510",
+        "doc_3102",
+        "doc_0886",
+        "doc_0568",
+        "doc_2712",
+        "doc_0423",
+        "doc_3138",
+        "doc_2150",
+        "doc_0570"
+      ],
+      "q28": [
+        "doc_1004",
+        "doc_1959",
+        "doc_2386",
+        "doc_1717",
+        "doc_1736",
+        "doc_2381",
+        "doc_1746",
+        "doc_2246",
+        "doc_2147",
+        "doc_1760"
+      ],
+      "q29": [
+        "doc_1662",
+        "doc_0396",
+        "doc_2369",
+        "doc_0574",
+        "doc_2742",
+        "doc_1083",
+        "doc_0779",
+        "doc_2150",
+        "doc_1356",
+        "doc_0240"
+      ],
+      "q30": [
+        "doc_2357",
+        "doc_2176",
+        "doc_2454",
+        "doc_2327",
+        "doc_2422",
+        "doc_2336",
+        "doc_0502",
+        "doc_1918",
+        "doc_2164",
+        "doc_1727"
+      ],
+      "q31": [
+        "doc_2142",
+        "doc_2185",
+        "doc_1746",
+        "doc_2011",
+        "doc_0544",
+        "doc_1703",
+        "doc_1736",
+        "doc_2769",
+        "doc_1742",
+        "doc_2585"
+      ],
+      "q32": [
+        "doc_2382",
+        "doc_0355",
+        "doc_2381",
+        "doc_1896",
+        "doc_0705",
+        "doc_0625",
+        "doc_3011",
+        "doc_0272",
+        "doc_1656",
+        "doc_0460"
+      ],
+      "q33": [
+        "doc_0506",
+        "doc_2577",
+        "doc_2204",
+        "doc_1982",
+        "doc_1918",
+        "doc_1822",
+        "doc_1927",
+        "doc_2231",
+        "doc_1727",
+        "doc_2610"
+      ],
+      "q34": [
+        "doc_0541",
+        "doc_2422",
+        "doc_2637",
+        "doc_2210",
+        "doc_2081",
+        "doc_0369",
+        "doc_1628",
+        "doc_0340",
+        "doc_1615",
+        "doc_2757"
+      ],
+      "q35": [
+        "doc_0205",
+        "doc_3115",
+        "doc_3013",
+        "doc_0287",
+        "doc_1487",
+        "doc_1110",
+        "doc_1242",
+        "doc_1900",
+        "doc_1553",
+        "doc_3090"
+      ],
+      "q36": [
+        "doc_2941",
+        "doc_2952",
+        "doc_2928",
+        "doc_2516",
+        "doc_2611",
+        "doc_2987",
+        "doc_3044",
+        "doc_3048",
+        "doc_2344",
+        "doc_2345"
+      ],
+      "q37": [
+        "doc_2225",
+        "doc_2186",
+        "doc_2678",
+        "doc_2680",
+        "doc_2292",
+        "doc_2759",
+        "doc_1692",
+        "doc_2155",
+        "doc_1528",
+        "doc_1792"
+      ],
+      "q38": [
+        "doc_2757",
+        "doc_2017",
+        "doc_1667",
+        "doc_2503",
+        "doc_2289",
+        "doc_1669",
+        "doc_1713",
+        "doc_2771",
+        "doc_2280",
+        "doc_0183"
+      ],
+      "q39": [
+        "doc_2519",
+        "doc_2543",
+        "doc_2516",
+        "doc_2627",
+        "doc_2499",
+        "doc_2514",
+        "doc_2527",
+        "doc_2511",
+        "doc_2559",
+        "doc_2584"
+      ],
+      "q40": [
+        "doc_1805",
+        "doc_1912",
+        "doc_1975",
+        "doc_1796",
+        "doc_2164",
+        "doc_2176",
+        "doc_2174",
+        "doc_1721",
+        "doc_1852",
+        "doc_2080"
+      ],
+      "q41": [
+        "doc_1964",
+        "doc_2370",
+        "doc_1808",
+        "doc_0009",
+        "doc_3001",
+        "doc_2073",
+        "doc_0540",
+        "doc_2874",
+        "doc_0063",
+        "doc_2626"
+      ],
+      "q42": [
+        "doc_0511",
+        "doc_1419",
+        "doc_3135",
+        "doc_3134",
+        "doc_2296",
+        "doc_2841",
+        "doc_3026",
+        "doc_2653",
+        "doc_2879",
+        "doc_0445"
+      ],
+      "q43": [
+        "doc_2618",
+        "doc_2611",
+        "doc_2942",
+        "doc_2941",
+        "doc_2987",
+        "doc_2892",
+        "doc_2952",
+        "doc_2692",
+        "doc_2645",
+        "doc_0085"
+      ]
+    },
+    "BM25": {
+      "q01": [
+        "doc_0499",
+        "doc_0745",
+        "doc_0125",
+        "doc_3027",
+        "doc_2684",
+        "doc_2720",
+        "doc_2926",
+        "doc_3125",
+        "doc_0029",
+        "doc_1303"
+      ],
+      "q02": [
+        "doc_2099",
+        "doc_1392",
+        "doc_2339",
+        "doc_2394",
+        "doc_2359",
+        "doc_1889",
+        "doc_1785",
+        "doc_2151",
+        "doc_2307",
+        "doc_1783"
+      ],
+      "q03": [
+        "doc_2699",
+        "doc_2672",
+        "doc_2899",
+        "doc_2543",
+        "doc_2595",
+        "doc_2897",
+        "doc_2557",
+        "doc_2816",
+        "doc_2554",
+        "doc_2258"
+      ],
+      "q04": [
+        "doc_2392",
+        "doc_2611",
+        "doc_1434",
+        "doc_2394",
+        "doc_0859",
+        "doc_2393",
+        "doc_2941",
+        "doc_2356",
+        "doc_0325",
+        "doc_1476"
+      ],
+      "q05": [
+        "doc_1666",
+        "doc_1736",
+        "doc_1703",
+        "doc_1785",
+        "doc_1740",
+        "doc_2450",
+        "doc_1716",
+        "doc_1781",
+        "doc_0024",
+        "doc_2184"
+      ],
+      "q06": [
+        "doc_2563",
+        "doc_2377",
+        "doc_2376",
+        "doc_0635",
+        "doc_2568",
+        "doc_2426",
+        "doc_2452",
+        "doc_2425",
+        "doc_2600",
+        "doc_2378"
+      ],
+      "q07": [
+        "doc_0050",
+        "doc_3053",
+        "doc_0236",
+        "doc_3149",
+        "doc_0233",
+        "doc_0192",
+        "doc_0106",
+        "doc_0195",
+        "doc_0193",
+        "doc_0237"
+      ],
+      "q08": [
+        "doc_1835",
+        "doc_2881",
+        "doc_2254",
+        "doc_2004",
+        "doc_2001",
+        "doc_2857",
+        "doc_1946",
+        "doc_1998",
+        "doc_2678",
+        "doc_1949"
+      ],
+      "q09": [
+        "doc_0879",
+        "doc_1595",
+        "doc_1650",
+        "doc_0812",
+        "doc_2253",
+        "doc_1651",
+        "doc_0340",
+        "doc_0421",
+        "doc_1516",
+        "doc_1462"
+      ],
+      "q10": [
+        "doc_0672",
+        "doc_0500",
+        "doc_0582",
+        "doc_0750",
+        "doc_0078",
+        "doc_1413",
+        "doc_0662",
+        "doc_0228",
+        "doc_0174",
+        "doc_0268"
+      ],
+      "q11": [
+        "doc_1498",
+        "doc_1282",
+        "doc_0917",
+        "doc_1569",
+        "doc_0843",
+        "doc_1543",
+        "doc_1547",
+        "doc_0768",
+        "doc_2392",
+        "doc_1039"
+      ],
+      "q12": [
+        "doc_1579",
+        "doc_2202",
+        "doc_0812",
+        "doc_1626",
+        "doc_0864",
+        "doc_0549",
+        "doc_1549",
+        "doc_1480",
+        "doc_0771",
+        "doc_0387"
+      ],
+      "q13": [
+        "doc_3113",
+        "doc_0448",
+        "doc_0785",
+        "doc_1204",
+        "doc_3134",
+        "doc_2859",
+        "doc_3101",
+        "doc_1178",
+        "doc_0391",
+        "doc_0624"
+      ],
+      "q14": [
+        "doc_2443",
+        "doc_2747",
+        "doc_2261",
+        "doc_1391",
+        "doc_0421",
+        "doc_1044",
+        "doc_0140",
+        "doc_1707",
+        "doc_0833",
+        "doc_2660"
+      ],
+      "q15": [
+        "doc_0319",
+        "doc_1742",
+        "doc_0118",
+        "doc_0393",
+        "doc_1781",
+        "doc_2243",
+        "doc_2251",
+        "doc_0248",
+        "doc_2760",
+        "doc_0158"
+      ],
+      "q16": [
+        "doc_3016",
+        "doc_0703",
+        "doc_2680",
+        "doc_3011",
+        "doc_1027",
+        "doc_2386",
+        "doc_1104",
+        "doc_0281",
+        "doc_1560",
+        "doc_0977"
+      ],
+      "q17": [
+        "doc_1431",
+        "doc_0694",
+        "doc_0225",
+        "doc_2939",
+        "doc_0687",
+        "doc_1499",
+        "doc_1410",
+        "doc_1502",
+        "doc_1282",
+        "doc_0214"
+      ],
+      "q18": [
+        "doc_2245",
+        "doc_2249",
+        "doc_2322",
+        "doc_2183",
+        "doc_1813",
+        "doc_1663",
+        "doc_2092",
+        "doc_2967",
+        "doc_1797",
+        "doc_1657"
+      ],
+      "q19": [
+        "doc_1209",
+        "doc_0324",
+        "doc_1269",
+        "doc_1006",
+        "doc_0372",
+        "doc_2013",
+        "doc_1237",
+        "doc_0091",
+        "doc_2151",
+        "doc_1752"
+      ],
+      "q20": [
+        "doc_1975",
+        "doc_1912",
+        "doc_2176",
+        "doc_1805",
+        "doc_2164",
+        "doc_2174",
+        "doc_2080",
+        "doc_1796",
+        "doc_2210",
+        "doc_1852"
+      ],
+      "q21": [
+        "doc_2938",
+        "doc_3006",
+        "doc_3109",
+        "doc_0119",
+        "doc_2370",
+        "doc_1441",
+        "doc_2567",
+        "doc_1351",
+        "doc_0914",
+        "doc_2740"
+      ],
+      "q22": [
+        "doc_2989",
+        "doc_0571",
+        "doc_2793",
+        "doc_0566",
+        "doc_2565",
+        "doc_0548",
+        "doc_3018",
+        "doc_0283",
+        "doc_0059",
+        "doc_0626"
+      ],
+      "q23": [
+        "doc_1299",
+        "doc_0351",
+        "doc_1116",
+        "doc_0158",
+        "doc_1047",
+        "doc_0891",
+        "doc_1015",
+        "doc_1418",
+        "doc_3012",
+        "doc_1052"
+      ],
+      "q24": [
+        "doc_2966",
+        "doc_2991",
+        "doc_3138",
+        "doc_1034",
+        "doc_0737",
+        "doc_0820",
+        "doc_1118",
+        "doc_1744",
+        "doc_1203",
+        "doc_1704"
+      ],
+      "q25": [
+        "doc_1191",
+        "doc_1883",
+        "doc_2982",
+        "doc_1559",
+        "doc_1750",
+        "doc_0510",
+        "doc_1524",
+        "doc_3056",
+        "doc_1548",
+        "doc_1007"
+      ],
+      "q26": [
+        "doc_1281",
+        "doc_2416",
+        "doc_2013",
+        "doc_2267",
+        "doc_2272",
+        "doc_2271",
+        "doc_2331",
+        "doc_2433",
+        "doc_2413",
+        "doc_2283"
+      ],
+      "q27": [
+        "doc_0379",
+        "doc_1510",
+        "doc_0036",
+        "doc_0568",
+        "doc_0570",
+        "doc_3102",
+        "doc_2712",
+        "doc_2186",
+        "doc_2407",
+        "doc_2258"
+      ],
+      "q28": [
+        "doc_1959",
+        "doc_1004",
+        "doc_2017",
+        "doc_2974",
+        "doc_1120",
+        "doc_1711",
+        "doc_1954",
+        "doc_2149",
+        "doc_0354",
+        "doc_2970"
+      ],
+      "q29": [
+        "doc_1083",
+        "doc_0396",
+        "doc_1662",
+        "doc_1356",
+        "doc_0630",
+        "doc_2742",
+        "doc_1699",
+        "doc_2986",
+        "doc_2322",
+        "doc_0054"
+      ],
+      "q30": [
+        "doc_2357",
+        "doc_2176",
+        "doc_2327",
+        "doc_2454",
+        "doc_2336",
+        "doc_2474",
+        "doc_2422",
+        "doc_2325",
+        "doc_2164",
+        "doc_2353"
+      ],
+      "q31": [
+        "doc_2142",
+        "doc_2185",
+        "doc_1703",
+        "doc_1736",
+        "doc_2876",
+        "doc_0459",
+        "doc_1953",
+        "doc_2152",
+        "doc_2011",
+        "doc_1746"
+      ],
+      "q32": [
+        "doc_3141",
+        "doc_0107",
+        "doc_0568",
+        "doc_0163",
+        "doc_3006",
+        "doc_1614",
+        "doc_0436",
+        "doc_0331",
+        "doc_1760",
+        "doc_2717"
+      ],
+      "q33": [
+        "doc_0506",
+        "doc_2577",
+        "doc_0429",
+        "doc_2204",
+        "doc_2479",
+        "doc_1982",
+        "doc_1822",
+        "doc_1769",
+        "doc_2614",
+        "doc_0597"
+      ],
+      "q34": [
+        "doc_0541",
+        "doc_2422",
+        "doc_2210",
+        "doc_2081",
+        "doc_1569",
+        "doc_2757",
+        "doc_0369",
+        "doc_0502",
+        "doc_2176",
+        "doc_2637"
+      ],
+      "q35": [
+        "doc_0205",
+        "doc_3115",
+        "doc_1110",
+        "doc_3013",
+        "doc_1900",
+        "doc_1553",
+        "doc_3151",
+        "doc_2716",
+        "doc_1492",
+        "doc_1212"
+      ],
+      "q36": [
+        "doc_2941",
+        "doc_2952",
+        "doc_2928",
+        "doc_2516",
+        "doc_3044",
+        "doc_3048",
+        "doc_2987",
+        "doc_2726",
+        "doc_2611",
+        "doc_0612"
+      ],
+      "q37": [
+        "doc_2186",
+        "doc_2225",
+        "doc_2759",
+        "doc_1082",
+        "doc_1193",
+        "doc_2680",
+        "doc_2340",
+        "doc_3154",
+        "doc_2831",
+        "doc_1528"
+      ],
+      "q38": [
+        "doc_1713",
+        "doc_0183",
+        "doc_2685",
+        "doc_2771",
+        "doc_2757",
+        "doc_1667",
+        "doc_2017",
+        "doc_2683",
+        "doc_2503",
+        "doc_2289"
+      ],
+      "q39": [
+        "doc_2627",
+        "doc_2519",
+        "doc_2527",
+        "doc_2543",
+        "doc_2516",
+        "doc_2499",
+        "doc_2584",
+        "doc_2514",
+        "doc_2588",
+        "doc_2559"
+      ],
+      "q40": [
+        "doc_1805",
+        "doc_2176",
+        "doc_2164",
+        "doc_2174",
+        "doc_1796",
+        "doc_1912",
+        "doc_1975",
+        "doc_2210",
+        "doc_2080",
+        "doc_1852"
+      ],
+      "q41": [
+        "doc_1964",
+        "doc_2073",
+        "doc_2370",
+        "doc_2626",
+        "doc_3013",
+        "doc_2877",
+        "doc_2874",
+        "doc_0620",
+        "doc_0540",
+        "doc_2165"
+      ],
+      "q42": [
+        "doc_0511",
+        "doc_3135",
+        "doc_1419",
+        "doc_3134",
+        "doc_3138",
+        "doc_0546",
+        "doc_2296",
+        "doc_0977",
+        "doc_2820",
+        "doc_2841"
+      ],
+      "q43": [
+        "doc_2892",
+        "doc_2811",
+        "doc_2942",
+        "doc_2987",
+        "doc_2644",
+        "doc_2645",
+        "doc_2618",
+        "doc_2611",
+        "doc_2855",
+        "doc_2941"
+      ]
+    }
+  },
+  "tabla": {
+    "TF-IDF": [
+      0.6047,
+      0.6977,
+      0.4812
+    ],
+    "BM25": [
+      0.7674,
+      0.8605,
+      0.715
+    ],
+    "BGE-M3": [
+      0.5116,
+      0.6279,
+      0.3396
+    ],
+    "RRF 1:1": [
+      0.7442,
+      0.8605,
+      0.5971
+    ],
+    "RRF 2:1": [
+      0.8372,
+      0.907,
+      0.6444
+    ]
+  },
+  "controles": {
+    "a01": {
+      "lang": "en",
+      "question": "What samples did the Hayabusa2 probe bring back from asteroid Ryugu?",
+      "pattern": "Hayabusa2|Ryugu"
+    },
+    "a02": {
+      "lang": "en",
+      "question": "Where on the Moon did India's Chandrayaan-3 lander touch down?",
+      "pattern": "Chandrayaan.3"
+    },
+    "a03": {
+      "lang": "en",
+      "question": "Which rover did China's Tianwen-1 mission land on Mars?",
+      "pattern": "Tianwen|Zhurong"
+    },
+    "a04": {
+      "lang": "en",
+      "question": "How many flights did the Ingenuity helicopter complete on Mars?",
+      "pattern": "Ingenuity helicopter|Mars helicopter"
+    },
+    "a05": {
+      "lang": "en",
+      "question": "How much material did OSIRIS-REx collect from asteroid Bennu?",
+      "pattern": "OSIRIS-REx|Bennu"
+    },
+    "a06": {
+      "lang": "en",
+      "question": "What went wrong when the Philae lander touched down on its comet?",
+      "pattern": "Philae"
+    },
+    "a07": {
+      "lang": "en",
+      "question": "How much did India's Mars Orbiter Mission cost?",
+      "pattern": "Mars Orbiter Mission|Mangalyaan"
+    },
+    "a08": {
+      "lang": "en",
+      "question": "On which side of the Moon did China's Chang'e 4 land?",
+      "pattern": "Chang.e 4"
+    },
+    "a09": {
+      "lang": "es",
+      "question": "¿Quién fue el primer director de la Agencia Espacial Española?",
+      "pattern": "Agencia Espacial Española|Spanish Space Agency"
+    },
+    "a10": {
+      "lang": "es",
+      "question": "¿Con qué precisión aterrizó en la Luna el módulo japonés SLIM?",
+      "pattern": "Smart Lander|SLIM lander"
+    },
+    "a11": {
+      "lang": "en",
+      "question": "Who won the 2010 FIFA World Cup?",
+      "pattern": "2010 (?:FIFA )?World Cup"
+    },
+    "a12": {
+      "lang": "en",
+      "question": "How many players are there on a rugby union team?",
+      "pattern": "rugby"
+    },
+    "a13": {
+      "lang": "es",
+      "question": "¿Cuál es la receta tradicional de la tortilla de patatas?",
+      "pattern": "tortilla de patatas|Spanish omelette"
+    },
+    "a14": {
+      "lang": "es",
+      "question": "¿Quién escribió la novela Cien años de soledad?",
+      "pattern": "Cien años de soledad|Years of Solitude|García Márquez"
+    },
+    "a15": {
+      "lang": "es",
+      "question": "¿Cuál es el río más largo de España?",
+      "pattern": "\\bTajo\\b|Tagus|longest river"
+    },
+    "l01": {
+      "lang": "es",
+      "question": "¿Qué función asumió el satélite geoestacionario japonés tras sustituir a JCSAT-R?",
+      "source": "q01"
+    },
+    "l02": {
+      "lang": "es",
+      "question": "¿Qué símbolo utilizó la misión del satélite espía para representar su alcance global?",
+      "source": "q09"
+    },
+    "l03": {
+      "lang": "es",
+      "question": "¿Qué ocurrió cuando una ratona volvió del espacio y tuvo crías?",
+      "source": "q12"
+    },
+    "l04": {
+      "lang": "es",
+      "question": "¿Qué satélite se lanzó junto a Arabsat-2A en una misión doble desde Kourou?",
+      "source": "q22"
+    },
+    "l05": {
+      "lang": "es",
+      "question": "¿Qué provocó un retraso en el lanzamiento relacionado con una bola de hielo en un cable umbilical?",
+      "source": "q29"
+    },
+    "l06": {
+      "lang": "es",
+      "question": "¿Por qué el satélite británico lanzado desde Woomera se construyó con piezas de repuesto?",
+      "source": "q31"
+    },
+    "l07": {
+      "lang": "fr",
+      "question": "Quel rôle le satellite géostationnaire japonais a-t-il joué après avoir remplacé JCSAT-R ?",
+      "source": "q01"
+    },
+    "l08": {
+      "lang": "fr",
+      "question": "Quel symbole la mission du satellite espion a-t-elle utilisé pour représenter sa portée mondiale ?",
+      "source": "q09"
+    },
+    "l09": {
+      "lang": "fr",
+      "question": "Que s'est-il passé lorsqu'une souris femelle est revenue de l'espace et a mis bas ?",
+      "source": "q12"
+    },
+    "l10": {
+      "lang": "fr",
+      "question": "Quel satellite a été lancé avec Arabsat-2A lors d'un lancement double depuis Kourou ?",
+      "source": "q22"
+    },
+    "l11": {
+      "lang": "fr",
+      "question": "Qu'est-ce qui a provoqué un retard de lancement lié à une boule de glace sur un câble ombilical ?",
+      "source": "q29"
+    },
+    "l12": {
+      "lang": "fr",
+      "question": "Pourquoi le satellite britannique lancé depuis Woomera a-t-il été construit avec des pièces de rechange ?",
+      "source": "q31"
+    }
+  },
+  "manual": {
+    "q03": {
+      "fiel": true,
+      "relevante": true,
+      "nota": "coincide con el fragmento de STS-34"
+    },
+    "q14": {
+      "fiel": true,
+      "relevante": true,
+      "nota": "la llamarada del 11 de marzo de 2015 está en el fragmento de IRIS; habla de IRIS, no de Phobos 1, que no se recuperó"
+    },
+    "q15": {
+      "fiel": true,
+      "relevante": true,
+      "nota": "fechas y deriva de DSP-23 coinciden con el fragmento de MiTEx"
+    },
+    "q21": {
+      "fiel": true,
+      "relevante": false,
+      "nota": "se abstiene sin la frase fija: el fragmento elegido de SOHO es la ficha y no menciona el ISTP"
+    },
+    "q25": {
+      "fiel": true,
+      "relevante": false,
+      "nota": "responde sobre Irazú (enviado a Japón), no sobre el satélite enviado a Francia"
+    },
+    "q27": {
+      "fiel": true,
+      "relevante": true,
+      "nota": "resume el fragmento de Orbital Express"
+    },
+    "q35": {
+      "fiel": true,
+      "relevante": true,
+      "nota": "ficha de Formosat-2: desactivado el 19 de agosto de 2016"
+    },
+    "q39": {
+      "fiel": false,
+      "relevante": true,
+      "nota": "el contexto no dice que STS-51-B fuera la última misión antes del accidente (fue STS-61-A)"
+    },
+    "q41": {
+      "fiel": true,
+      "relevante": true,
+      "nota": "unos dos años hasta fallar en 1969, como dice el fragmento"
+    },
+    "q43": {
+      "fiel": true,
+      "relevante": true,
+      "nota": "récord de permanencia en órbita de Soyuz TM-15"
+    }
+  }
+}
